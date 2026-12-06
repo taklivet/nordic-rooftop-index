@@ -10,9 +10,9 @@
   },
   "generatedAt": "2026-11-20",
   "counts": {
-    "totalVenues": 66,
+    "totalVenues": 67,
     "rooftops": 50,
-    "hotelRestaurants": 16,
+    "hotelRestaurants": 17,
     "cities": 11,
     "yearRoundRooftops": 43,
     "rainShelteredRooftops": 47,
@@ -1055,6 +1055,34 @@
       "hotelParent": "Revier",
       "lastVerified": "2026-11-19",
       "sourceUrl": "https://taklivet.no/oslo/oransjeriet"
+    },
+    {
+      "slug": "palmen-restaurant",
+      "name": "Palmen Restaurant",
+      "category": "hotel-restaurant",
+      "citySlug": "oslo",
+      "cityName": "Oslo",
+      "countryCode": "NO",
+      "neighborhood": "Sentrum",
+      "address": "Karl Johans gate 31, 0159 Oslo",
+      "geo": {
+        "lat": 59.913745,
+        "lng": 10.739477
+      },
+      "floorLevel": null,
+      "elevationNote": null,
+      "bearingDeg": null,
+      "bearingCardinal": null,
+      "rainShelter": null,
+      "yearRound": null,
+      "seasonLabel": null,
+      "capacityMax": 40,
+      "seatedCapacity": 40,
+      "isRentable": true,
+      "hasRooftopPool": false,
+      "hotelParent": null,
+      "lastVerified": "2026-12-06",
+      "sourceUrl": "https://taklivet.no/oslo/palmen-restaurant"
     },
     {
       "slug": "red-rooftop-okern",
