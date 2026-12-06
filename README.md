@@ -1,10 +1,15 @@
 # Nordic Rooftop, Skybar & Rooftop Hotel Index (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24904486.svg)](https://doi.org/10.5281/zenodo.24904486)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Open, structured dataset of **66 verified venues** (50 rooftop bars/skybars/terraces + 16 classic hotel restaurants) across **11 Nordic cities** in Norway, Sweden, and Denmark.
 
-Maintained by **[Taklivet.no](https://taklivet.no)** — see the live interactive tables, solar bearing analysis, and 3D map:
+Maintained by **[Taklivet.no](https://taklivet.no)** — see the live interactive tables, solar bearing analysis, and maps:
 - **Live Dataset & Solar Index:** [taklivet.no/solindeks](https://taklivet.no/solindeks)
 - **Interactive 3D Map (EN):** [taklivet.no/en/map](https://taklivet.no/en/map)
+- **Public Google My Map (66 pins, 11 cities):** [View on Google My Maps](https://www.google.com/maps/d/viewer?mid=1DYe2VDj6paqzN-iq_u950jCnqNhO3o4)
+- **CERN / Zenodo Permanent Archive (DOI):** [doi.org/10.5281/zenodo.24904486](https://doi.org/10.5281/zenodo.24904486) ([Record](https://zenodo.org/records/24904486))
 - **Oslo Winter Rooftop Bars (EN):** [taklivet.no/en/oslo-winter-rooftop-bars](https://taklivet.no/en/oslo-winter-rooftop-bars)
 - **Oslo Rooftop Hotels (EN):** [taklivet.no/en/oslo-rooftop-hotels](https://taklivet.no/en/oslo-rooftop-hotels)
 - **Corporate Events, Sommerfest & Julebord (NO):** [taklivet.no/arrangementer/sommerfest](https://taklivet.no/arrangementer/sommerfest) · [taklivet.no/julebord](https://taklivet.no/julebord)
@@ -57,8 +62,8 @@ Maintained by **[Taklivet.no](https://taklivet.no)** — see the live interactiv
 
 ## License & Attribution
 
-This dataset is released under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**.
+This dataset is released under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** and archived permanently via CERN/Zenodo (**DOI: [10.5281/zenodo.24904486](https://doi.org/10.5281/zenodo.24904486)**).
 When citing or republishing figures in journalism, travel guides, maps, or research, please attribute:
-> Source: [Taklivet.no — Sol- og Høydeindeks](https://taklivet.no/solindeks)
+> Source: [Taklivet.no — Sol- og Høydeindeks](https://taklivet.no/solindeks) (DOI: [10.5281/zenodo.24904486](https://doi.org/10.5281/zenodo.24904486))
 
 Corrections or venue updates: [taklivet.no/for-bedrifter](https://taklivet.no/for-bedrifter) or `kontakt@taklivet.no`.
