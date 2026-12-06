@@ -3,12 +3,12 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24904486.svg)](https://doi.org/10.5281/zenodo.24904486)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Open, structured dataset of **66 verified venues** (50 rooftop bars/skybars/terraces + 16 classic hotel restaurants) across **11 Nordic cities** in Norway, Sweden, and Denmark.
+Open, structured dataset of **67 verified venues** (50 rooftop bars/skybars/terraces + 17 classic hotel restaurants) across **11 Nordic cities** in Norway, Sweden, and Denmark.
 
 Maintained by **[Taklivet.no](https://taklivet.no)** — see the live interactive tables, solar bearing analysis, and maps:
 - **Live Dataset & Solar Index:** [taklivet.no/solindeks](https://taklivet.no/solindeks)
 - **Interactive 3D Map (EN):** [taklivet.no/en/map](https://taklivet.no/en/map)
-- **Public Google My Map (66 pins, 11 cities):** [View on Google My Maps](https://www.google.com/maps/d/viewer?mid=1DYe2VDj6paqzN-iq_u950jCnqNhO3o4)
+- **Public Google My Map (67 pins, 11 cities):** [View on Google My Maps](https://www.google.com/maps/d/viewer?mid=1DYe2VDj6paqzN-iq_u950jCnqNhO3o4)
 - **CERN / Zenodo Permanent Archive (DOI):** [doi.org/10.5281/zenodo.24904486](https://doi.org/10.5281/zenodo.24904486) ([Record](https://zenodo.org/records/24904486))
 - **Oslo Winter Rooftop Bars (EN):** [taklivet.no/en/oslo-winter-rooftop-bars](https://taklivet.no/en/oslo-winter-rooftop-bars)
 - **Oslo Rooftop Hotels (EN):** [taklivet.no/en/oslo-rooftop-hotels](https://taklivet.no/en/oslo-rooftop-hotels)
@@ -48,7 +48,7 @@ Maintained by **[Taklivet.no](https://taklivet.no)** — see the live interactiv
 
 ## City Hubs on Taklivet.no
 
-- [Oslo (27 venues)](https://taklivet.no/oslo)
+- [Oslo (28 venues)](https://taklivet.no/oslo)
 - [Bergen (7 venues)](https://taklivet.no/bergen)
 - [Trondheim (4 venues)](https://taklivet.no/trondheim)
 - [Tromsø (5 venues)](https://taklivet.no/tromso)
